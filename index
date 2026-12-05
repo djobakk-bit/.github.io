@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой первый сайт</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+    }
+
+    h1 {
+      font-size: 46px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #b8c2d6;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 15px 28px;
+      border: none;
+      border-radius: 12px;
+      background: #6366f1;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #818cf8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Привет! 👋</h1>
+    <p>Это мой первый сайт, опубликованный в интернете.</p>
+    <p>Скоро здесь появится мой настоящий проект!</p>
+
+    <button onclick="alert('Сайт работает! 🚀')">
+      Проверить сайт
+    </button>
+  </div>
+
+</body>
+</html>
